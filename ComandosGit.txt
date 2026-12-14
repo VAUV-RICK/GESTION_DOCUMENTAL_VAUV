@@ -1,0 +1,1 @@
+find . -type f -not -path './.git/*' -size +50M -printf '%s %p\n' | sort -nr | awk '{printf "%.2f MB\t%s\n", $1/1048576, $2}'

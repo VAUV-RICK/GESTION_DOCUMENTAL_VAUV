@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagrama de Flujo</title>
+    <style>
+        .flowchart {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        .flowchart svg {
+            width: 80%;
+            height: auto;
+        }
+        .box, .diamond {
+            stroke: #000;
+            fill: #fff;
+            stroke-width: 2;
+        }
+        .arrow {
+            fill: none;
+            stroke: #000;
+            stroke-width: 2;
+            marker-end: url(#arrowhead);
+        }
+        text {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="flowchart">
+    <svg viewBox="0 0 800 1000">
+        <defs>
+            <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+                <polygon points="0 0, 10 3.5, 0 7" />
+            </marker>
+        </defs>
+
+        <!-- Start -->
+        <rect x="300" y="50" width="200" height="50" class="box"/>
+        <text x="350" y="80">Inicio</text>
+        <line x1="400" y1="100" x2="400" y2="120" class="arrow"/>
+
+        <!-- Preparar Inóculo -->
+        <rect x="300" y="120" width="200" height="50" class="box"/>
+        <text x="340" y="150">Preparar Inóculo</text>
+        <line x1="400" y1="170" x2="400" y2="190" class="arrow"/>
+
+        <!-- Realizar Cosecha -->
+        <rect x="300" y="190" width="200" height="50" class="box"/>
+        <text x="345" y="220">Realizar Cosecha</text>
+        <line x1="400" y1="240" x2="400" y2="260" class="arrow"/>
+
+        <!-- Cambiar de Cama -->
+        <rect x="300" y="260" width="200" height="50" class="box"/>
+        <text x="345" y="290">Cambiar de Cama</text>
+        <line x1="400" y1="310" x2="400" y2="330" class="arrow"/>
+
+        <!-- Incrementar Contador -->
+        <rect x="300" y="330" width="200" height="50" class="box"/>
+        <text x="305" y="360">Incrementar Contador de Días +7</text>
+        <line x1="400" y1="380" x2="400" y2="400" class="arrow"/>
+
+        <!-- ¿Han Pasado 28 Días? -->
+        <polygon points="300,400 500,400 450,450 350,450" class="diamond"/>
+        <text x="315" y="430">¿Han Pasado 28 Días?</text>
+        <line x1="450" y1="450" x2="480" y2="450" class="arrow"/>
+        <line x1="320" y1="450" x2="350" y2="450" class="arrow"/>
+
+        <!-- Sí - Terminar -->
+        <rect x="480" y="420" width="200" height="50" class="box"/>
+        <text x="545" y="450">Terminar</text>
+
+        <!-- No - Repetir Bucle -->
+        <line x1="320" y1="450" x2="320" y2="500" class="arrow"/>
+        <line x1="320" y1="500" x2="400" y2="500" class="arrow"/>
+        <line x1="400" y1="500" x2="400" y2="120" class="arrow"/>
+    </svg>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+-----POTENCIA CALCULADA PELA FORMULA DE SPEARMAN-KARBER-----
+------PREPARACAO DE REFERENCIA------
+DOSE         POSITIVOS / INOCULADOS
+ 1           10     /     10
+ 2           5     /     10
+ 3           2     /     10
+ 4           1     /     10
+------------------------------------------------------------
+------PREPARACAO TESTE =030625------
+ 1           8     /     10
+ 2           5     /     10
+ 3           3     /     10
+ 4           1     /     10
+-----------RESULTADOS-----------
+**************************
+*VALOR ANTIGENICO= .8513396 *
+
+POTENCIA= 2.468885  U.I./ml
+**************************
+DESVIO PADRAO DO LOGARITMO DO VALOR ANTIGENICO= .256289
+DE50(PADRAO)= 2.468136E-02      LOG DE50=-1.607631      RECIPROCO= 40.51641
+DE50(TESTE) = .0289912      LOG DE50=-1.537734      RECIPROCO= 34.49323
+QUER CONTINUAR (S)(N)?
+
+
+
+
+
+----------TITULO CALCULADO PELA FORMULA DE SPEARMAN-KARBER-------
+DOSE         POSITIVOS / INOCULADOS    AMOSTRA=031024
+ 1           9      /      10
+ 2           7      /      10
+ 3           4      /      10
+ 4           1      /      10
+***************RESULTADOS*****************
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+ TITULO= 6.309571E-08  LOG TITULO=-7.2
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+DESVIO PADRAO DO LOGARITMO DA DE50= .2645751
+SE QUER MAIS UM ANALISE,TECLE RUN enter
+      QUER CONTINUAR    SIM (S)  ,  NAO (N)       ?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
